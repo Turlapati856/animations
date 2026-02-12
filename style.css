@@ -1,0 +1,23 @@
+.container{
+    width:200px;
+    height: 200px;
+    /* background-color: black; */
+    border: 10px solid black;
+    border-top:10px solid transparent;
+    border-radius: 50%;
+    animation-name: rotate;
+    animation-duration: 1s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+@keyframes rotate {
+    from{
+        transform: rotate(0deg);
+
+    }
+    to{
+        transform: rotate(360deg);
+
+    }
+    
+}
